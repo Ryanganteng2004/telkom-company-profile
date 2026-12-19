@@ -7,7 +7,7 @@ require 'includes/header.php';
     <div class="container" style="max-width: 720px;">
         <div class="section-heading" style="margin-bottom: 32px;">
             <span class="badge">Hubungi Kami</span>
-            <h1>Hubungi Kami Sekarang</h1>
+            <h1>Kirim Pesan Kepada Kami</h1>
             <p>Punya pertanyaan, saran, atau masukan? Kirimkan pesan Anda melalui formulir di bawah ini.</p>
         </div>
 
